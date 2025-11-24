@@ -8,6 +8,7 @@ All concepts include detailed documentation and working code examples:
 
 - **[📖 Documentation](./docs/)** - Detailed explanations for each concept
 - **[💻 Code Examples](./examples/)** - Working code examples you can run
+- **[❓ Interview Questions](./docs/19-interview-questions.md)** - 75+ interview questions with answers
 
 ## Table of Contents
 
@@ -844,7 +845,8 @@ nodejs-core/
 │   ├── 15-utilities.md
 │   ├── 16-best-practices.md
 │   ├── 17-event-loop.md
-│   └── 18-express-framework.md
+│   ├── 18-express-framework.md
+│   └── 19-interview-questions.md
 ├── examples/                # Working code examples
 │   ├── 01-core-fundamentals.js
 │   ├── 02-modules/
@@ -864,6 +866,22 @@ nodejs-core/
 │   └── 18-express/
 └── README.md
 ```
+
+## Interview Questions
+
+**📖 [Comprehensive Interview Questions List](./docs/19-interview-questions.md)**
+
+A complete collection of 75+ Node.js interview questions covering:
+- Core fundamentals and architecture
+- Asynchronous programming and Event Loop
+- Streams, Events, and HTTP
+- Child Processes and Clusters
+- Express.js and best practices
+- Advanced topics and scenarios
+
+Perfect for interview preparation and knowledge assessment.
+
+---
 
 ## Resources
 
